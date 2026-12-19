@@ -1,0 +1,60 @@
+{
+  "name": "agh-my-app",
+  "version": "1.4.0",
+  "description": "AGH 社区插件：把 Market Research Cockpit（mrd）的实时行情 MCP 服务接入 AGH，并附带一份盘面研究工作流技能。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "README.md",
+    "LICENSE",
+    "skills"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "mcp",
+    "market-data",
+    "quotes",
+    "research"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=18"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Market Research Cockpit 行情接入",
+          "summary": "用 mcp.json 声明 mrd 行情 MCP 服务（Streamable HTTP、免密钥），并提供一个只读连接自检工具与一份盘面研究技能。",
+          "description": "上游 Market Research Cockpit 是单屏实时行情面板，其面向代理的入口是一个免密钥的 Streamable HTTP MCP 服务，提供行情、板块、期货、资金流、快讯等查询。本插件把该服务声明为 AGH 的 MCP 连接，注册一个只读自检工具读取 mcp.json 并给出可复制的修复步骤，另附带一份盘面研究工作流技能。",
+          "locales": {
+            "en": {
+              "displayName": "Market Research Cockpit bridge",
+              "summary": "Declares the mrd market-data MCP server (Streamable HTTP, keyless) in mcp.json, plus a read-only connection check tool and a market-research workflow skill.",
+              "description": "The upstream Market Research Cockpit is a one-screen real-time market dashboard whose agent-facing entry point is a keyless Streamable HTTP MCP server for quotes, sectors, futures, money flow and news flashes. This plugin declares that server as an AGH MCP connection, registers one read-only tool that inspects mcp.json and prints copy-pasteable fixes, and bundles a market-research workflow skill."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Market Research Cockpit 行情接入",
+      "summary": "用 mcp.json 声明 mrd 行情 MCP 服务（Streamable HTTP、免密钥），并提供一个只读连接自检工具与一份盘面研究技能。",
+      "description": "上游 Market Research Cockpit 是单屏实时行情面板，其面向代理的入口是一个免密钥的 Streamable HTTP MCP 服务，提供行情、板块、期货、资金流、快讯等查询。本插件把该服务声明为 AGH 的 MCP 连接，注册一个只读自检工具读取 mcp.json 并给出可复制的修复步骤，另附带一份盘面研究工作流技能。"
+    }
+  }
+}

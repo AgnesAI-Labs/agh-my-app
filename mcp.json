@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mrd": {
+      "type": "http",
+      "url": "https://mrd.hermes.cc.cd/mcp"
+    }
+  }
+}

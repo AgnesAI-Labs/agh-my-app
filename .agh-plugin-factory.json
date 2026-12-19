@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-my-app",
+  "version": "1.4.0",
+  "canonicalId": "npm:my-app@1.4.0",
+  "originRepo": "theBigGavin/marketingdashboard",
+  "sourceDigest": "sha256:c826c166a5b2c92b9f90693c086662ab834660386494fcec0e6ee542e7923f88",
+  "candidateDigest": "sha256:fc25ce1d2eac63deb034a06e29216e92f1a204866bc4db6a1baecbcd4edbaf4c",
+  "updatedAt": "2026-12-19T02:38:28.854Z"
+}
